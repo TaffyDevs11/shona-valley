@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="preload">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.404">Page not found — Shona Valley Associates</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf8f0">
+<!-- GitHub Pages serves 404.html from any path, so resolve assets from the site root. -->
+<script>
+  (function () {
+    var p = location.pathname.split("/").filter(Boolean);
+    var root = location.hostname.endsWith("github.io") && p.length ? "/" + p[0] + "/" : "/";
+    document.write('<base href="' + root + '">');
+  })();
+</script>
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Plus+Jakarta+Sans:wght@300..700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('sv-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.setAttribute('data-theme',t);if(localStorage.getItem('sv-lang')==='sn')d.lang='sn';}catch(e){}})();</script>
+<noscript><style>html.preload main,html.preload .site-header{opacity:1}</style></noscript>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body data-page="404" data-base="">
+<main id="main">
+  <section class="nf">
+    <div>
+      <div class="nf-code reveal-scale">404</div>
+      <h1 class="reveal" style="font-size:clamp(2rem,4vw,3.25rem);margin-top:1rem" data-i18n="nf.title">We couldn't find that page.</h1>
+      <p class="lead reveal center" style="margin:0 auto 2rem" data-i18n="nf.text">Your project records remain protected. Return to the home page or sign in to open your dashboard.</p>
+      <div class="hero-actions reveal" style="justify-content:center">
+        <a class="btn" href="index.html"><span data-i18n="nf.home">Back to home</span></a>
+        <a class="btn btn--ghost" href="portal/index.html"><span data-i18n="nf.signin">Sign in</span></a>
+        <a class="btn btn--ghost" href="contact.html"><span data-i18n="nf.support">Contact support</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

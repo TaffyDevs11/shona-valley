@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" class="preload">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.signin">Sign in — Shona Valley Portal</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf8f0">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Inter:wght@300..700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/portal.css">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('sv-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.setAttribute('data-theme',t);if(localStorage.getItem('sv-lang')==='sn')d.lang='sn';}catch(e){}})();</script>
+<noscript><style>html.preload main{opacity:1}</style></noscript>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/login.js" defer></script>
+</head>
+<body data-portal data-page="signin" data-base="../" data-login="admin">
+<main id="main" class="signin">
+  <section class="signin-art">
+    <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/logo-mark.png" alt="" width="44" height="44"></span><span class="brand-text"><span class="brand-name"><b>Shona</b> Valley</span><span class="brand-sub" data-i18n="pt.brand.admin">Operations</span></span></a>
+    <div>
+      <p class="eyebrow reveal" style="color:var(--gold)" data-i18n="si.o.eyebrow">Staff only</p>
+      <h1 class="reveal" data-i18n="si.o.title">Operations console.</h1>
+      <p class="reveal" style="color:rgba(234,227,213,.72);max-width:42ch" data-i18n="si.o.lead">Triage enquiries, verify evidence, manage suppliers and keep the audit trail — with read-only views of the client and supplier portals.</p>
+    </div>
+    <p class="small reveal" style="color:rgba(234,227,213,.5);margin:0" data-i18n="foot.motto">Your Project. Your Resources. Your Control.</p>
+  </section>
+
+  <section class="signin-form">
+    <div class="signin-tools">
+      <div class="lang-switch" data-lang="en" role="group" aria-label="Language"><span class="lang-thumb"></span><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="sn" aria-pressed="false">SN</button></div>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle light or dark theme"><i data-icon="moon" class="i-moon"></i><i data-icon="sun" class="i-sun"></i></button>
+    </div>
+    <div class="signin-box">
+      <span class="demo-flag reveal"><i data-icon="alert"></i><span data-i18n="si.demo">Demo environment · sample data only</span></span>
+      <h2 class="reveal" style="font-size:clamp(2rem,3vw,2.6rem);margin:1.25rem 0 .5rem" data-i18n="si.o.h">Staff sign in</h2>
+      <p class="muted reveal" data-i18n="si.o.p">Restricted to authorised Shona Valley staff. This preview uses a sample staff account.</p>
+      <form class="form reveal" data-signin style="margin:1.75rem 0 1rem">
+        <div class="field"><label for="si-email" data-i18n="ct.f.email">Email</label><input class="input" id="si-email" type="email" value="k.ncube@example.com" readonly></div>
+        <div class="field"><label for="si-pass" data-i18n="si.pass">Password</label><input class="input" id="si-pass" type="password" value="demo-preview" readonly></div>
+        <button class="btn btn--block" type="submit"><span data-i18n="si.go">Enter demo portal</span><i data-icon="arrow" class="arrow"></i></button>
+      </form>
+      <p class="small muted reveal" data-i18n="si.o.real">In the live version this page sits on a private address with two-step verification and is never linked from the public website.</p>
+      <p class="small reveal"><a class="link-arrow" href="../index.html"><span data-i18n="si.back">Back to website</span></a></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
